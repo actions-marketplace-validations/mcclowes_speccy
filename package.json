@@ -29,21 +29,38 @@
     "check": "npm run lint && npm run format:check && npm run typecheck && npm test && npm run build",
     "create:reference": "node packages/create-speccy-reference/index.js"
   },
+  "overrides": {
+    "@docusaurus/core": {
+      "tinypool": "2.1.2"
+    },
+    "copy-webpack-plugin": {
+      "serialize-javascript": "7.1.2"
+    },
+    "css-minimizer-webpack-plugin": {
+      "serialize-javascript": "7.1.2"
+    },
+    "sockjs": {
+      "uuid": "11.1.1"
+    },
+    "postcss-selector-parser": "^7.1.6",
+    "esbuild": "^0.28.2"
+  },
   "engines": {
     "node": ">=22"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^0.7.0",
-    "@changesets/cli": "^2.31.1",
+    "@changesets/cli": "^3.1.0",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.8.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.3",
-    "globals": "^17.9.0",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.3.0",
-    "prettier": "^3.9.6",
-    "typescript-eslint": "^8.66.0"
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "typescript-eslint": "^8.74.0"
   },
   "lint-staged": {
     "*.{js,jsx,mjs,cjs,ts,tsx}": [
